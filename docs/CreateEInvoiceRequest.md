@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**data** | [**serde_json::Value**](.md) | JSON payload that represents the Peppol BIS Billing 3.0 UBL Invoice (https://docs.peppol.eu/poacc/billing/3.0/) Use the Get schema endpoint to see the detailed payload structure. | 
+**data** | [**serde_json::Value**](.md) | JSON payload that represents the Peppol BIS Billing 3.0 UBL Invoice (https://docs.peppol.eu/poacc/billing/3.0/) Use the Get schema endpoint to see the detailed payload structure. The object has a single key, `ubl:Invoice`; any other key is rejected with 422. | 
 **r#type** | Option<[**models::EInvoiceType**](eInvoiceType.md)> |  | [optional]
 **output** | Option<**String**> | Response format. When the \"file\" option is used the API returns the file inline. | [optional][default to Base64]
 

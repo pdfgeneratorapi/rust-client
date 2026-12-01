@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**content_base64** | **String** | Base64 image string | 
+**content_base64** | **String** | A PNG, JPEG, WebP or AVIF image as a base64 string | 
 **position** | Option<[**models::WatermarkPosition**](watermarkPosition.md)> |  | [optional]
 **rotation** | Option<**i32**> | Watermark rotation | [optional][default to 0]
 **scale** | Option<**f64**> | Watermark image scale | [optional][default to 1]

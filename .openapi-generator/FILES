@@ -73,6 +73,7 @@ docs/GetFonts200Response.md
 docs/GetFormSchema200Response.md
 docs/GetStatus200Response.md
 docs/GetTemplateLibrary200Response.md
+docs/GetTemplateLibraryItems200Response.md
 docs/GetTemplateSchema200Response.md
 docs/ImportFormBase64.md
 docs/ImportFormRequest.md
@@ -121,6 +122,11 @@ docs/KeyFieldParam.md
 docs/MakeAccessibleBase64.md
 docs/MakeAccessibleRequest.md
 docs/MakeAccessibleUrl.md
+docs/MeasureText200Response.md
+docs/MeasureText200ResponseMeta.md
+docs/MeasureText200ResponseResponseInner.md
+docs/MeasureTextRequest.md
+docs/MeasureTextRequestTextsInner.md
 docs/MetadataParam.md
 docs/MiscApi.md
 docs/OpenEditorRequest.md
@@ -247,6 +253,7 @@ src/models/get_fonts_200_response.rs
 src/models/get_form_schema_200_response.rs
 src/models/get_status_200_response.rs
 src/models/get_template_library_200_response.rs
+src/models/get_template_library_items_200_response.rs
 src/models/get_template_schema_200_response.rs
 src/models/import_form_base64.rs
 src/models/import_form_request.rs
@@ -295,6 +302,11 @@ src/models/key_field_param.rs
 src/models/make_accessible_base64.rs
 src/models/make_accessible_request.rs
 src/models/make_accessible_url.rs
+src/models/measure_text_200_response.rs
+src/models/measure_text_200_response_meta.rs
+src/models/measure_text_200_response_response_inner.rs
+src/models/measure_text_request.rs
+src/models/measure_text_request_texts_inner.rs
 src/models/metadata_param.rs
 src/models/mod.rs
 src/models/open_editor_request.rs

@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**content_url** | **String** | URL to an image | 
+**content_url** | **String** | URL to a PNG, JPEG, WebP or AVIF image | 
 **position** | Option<[**models::WatermarkPosition**](watermarkPosition.md)> |  | [optional]
 **rotation** | Option<**i32**> | Watermark rotation | [optional][default to 0]
 **scale** | Option<**f64**> | Watermark image scale | [optional][default to 1]

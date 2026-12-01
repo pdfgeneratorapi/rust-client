@@ -44,7 +44,7 @@ Name | Type | Description  | Required | Notes
 
 ## get_template_version
 
-> models::InlineObject18 get_template_version(template_id, template_version)
+> models::InlineObject18 get_template_version(template_id, template_version, images)
 Get template version
 
 Returns the template definition of the specified version. 
@@ -56,6 +56,7 @@ Name | Type | Description  | Required | Notes
 ------------- | ------------- | ------------- | ------------- | -------------
 **template_id** | **i32** | Template unique identifier | [required] |
 **template_version** | **i32** | Unique ID of the template version. | [required] |
+**images** | Option<**String**> | `omit` replaces every file embedded in the definition with a short marker naming its type and size, such as `[omitted: image/png, 48 KB]`: an image given as a data URI (a component's `value`, a page's `backgroundImage`, an entry of `resources`) and the `backgroundPdf`. The rest of the definition is unchanged. A definition that still carries a marker cannot be saved: read the template with its images to change it, or change it with the template builder. `include`, the default, returns the definition whole.  |  |[default to include]
 
 ### Return type
 
