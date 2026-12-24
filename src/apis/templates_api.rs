@@ -51,6 +51,7 @@ pub enum DeleteTemplateError {
     Status402(models::Error),
     Status403(models::Error),
     Status404(models::Error),
+    Status409(models::Error),
     Status422(models::ValidationError),
     Status429(models::Error),
     Status500(models::Error),
